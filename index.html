@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Me – Perú | Organización Misionera Internacional</title>
+    <meta name="description"
+        content="Organización Misionera Internacional e Interdenominacional Send Me – Perú. Cumpliendo la Gran Comisión a través de la evangelización, capacitación y envío de líderes.">
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="webroot/css/styles.css">
+</head>
+
+<body>
+
+    <!-- =====================================================================
+         PANTALLA DE BIENVENIDA / ENTRADA CON MARCOS 16:15
+         ===================================================================== -->
+    <div class="welcome-splash" id="welcomeSplash">
+        <div class="welcome-splash-card">
+            <div class="splash-logo-ring">
+                <img src="webroot/img/logo.png" alt="Logo Organización Misionera Internacional Send Me – Perú">
+            </div>
+            <div class="splash-badge">
+                <i class="fas fa-earth-americas"></i> <span data-i18n="splash.sub">La Gran Comisión en los 5
+                    Continentes</span>
+            </div>
+            <h1 class="splash-org-title">
+                Organización Misionera Internacional<br>
+                <span>“SEND ME – PERÚ”</span>
+            </h1>
+            <div class="splash-verse-box">
+                <p class="splash-verse-text" data-i18n="splash.verso">
+                    “Y les dijo: Id por todo el mundo y predicad el evangelio a toda criatura.”
+                </p>
+                <span class="splash-verse-ref" data-i18n="splash.cita">— Marcos 16:15</span>
+            </div>
+            <button type="button" class="splash-enter-btn" id="enterSiteBtn">
+                <span data-i18n="splash.btn_entrar">Ingresar al Portal Oficial</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         BARRA SUPERIOR INSTITUCIONAL
+         ===================================================================== -->
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html#muro-inicio" onclick="goHomeFeedSmooth(event)">
+                    <img src="webroot/img/logo.png" alt="Logo Send Me – Perú" class="logo-img">
+                    <div class="logo-brand-text">
+                        <span class="logo-brand-title">SEND ME – PERÚ</span>
+                        <span class="logo-brand-sub">Org. Misionera Internacional</span>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a class="nav-menu-a active" href="index.html#muro-inicio" onclick="goHomeFeedSmooth(event)"
+                            data-i18n="nav.inicio">-Inicio-</a></li>
+                    <li><a class="nav-menu-a" href="webroot/pages/nosotros.html" data-i18n="nav.nosotros">-Nuestra
+                            Iglesia-</a></li>
+                    <li><a class="nav-menu-a" href="webroot/pages/campos_accion.html" data-i18n="nav.campos">-Campos de
+                            Acción-</a></li>
+                    <li><a class="nav-menu-a" href="webroot/pages/eventos.html" data-i18n="nav.eventos">-Eventos-</a>
+                    </li>
+                    <li id="darContainer">
+                        <a class="nav-menu-a" href="webroot/pages/dar.html" data-i18n="nav.dar">-Como apoyarnos-</a>
+                        <div id="darMenu" class="dar-dropdown-custom">
+                            <a href="webroot/pages/dar.html" data-i18n="nav.financiamiento">Financieramente</a>
+                            <a href="webroot/pages/donar_objetos.html" data-i18n="nav.materialismo">Materialmente</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#portal-transmisiones" class="btn-live-pill" title="Portal de Transmisiones en Vivo">
+                    <span class="live-dot"></span> <span data-i18n="nav.en_vivo">En Vivo</span>
+                </a>
+                <button type="button" class="btn-pastor-mode" id="togglePastorModeBtn">
+                    <i class="fas fa-user-shield"></i> <span>Modo Edición (Demo Pastor)</span>
+                </button>
+                <div class="lang-dropdown-container">
+                    <button class="lang-globe-btn" id="langToggle" aria-label="Cambiar idioma">
+                        <i class="fas fa-globe"></i>
+                    </button>
+                    <div class="lang-dropdown-menu" id="langMenu">
+                        <button onclick="cambiarIdioma('es')" class="lang-option active">Español</button>
+                        <button onclick="cambiarIdioma('en')" class="lang-option">English</button>
+                        <button onclick="cambiarIdioma('fr')" class="lang-option">Français</button>
+                        <button onclick="cambiarIdioma('pt')" class="lang-option">Português</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         HERO / PORTADA PRINCIPAL EDITABLE EN VIVO
+         ===================================================================== -->
+    <section class="hero-modern">
+        <div class="container hero-modern-grid">
+            <div>
+                <div class="hero-kicker">
+                    <i class="fas fa-dove"></i> <span>¡Heme aquí, envíame a mí! • Isaías 6:8</span>
+                </div>
+                <h1 class="hero-modern-title" data-i18n="hero.titulo">
+                    Organización Misionera Internacional <br> “SEND ME – PERÚ”
+                </h1>
+                <p class="hero-verse-pill">
+                    “Id por todo el mundo y predicad el evangelio a toda criatura.”
+                    <strong>(Marcos 16:15)</strong>
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#muro-inicio" class="btn-gold">
+                        <i class="fas fa-play-circle"></i> <span data-i18n="feed.btn_ver_muro">Ver Muro y Videos</span>
+                    </a>
+                    <a href="#campos-inicio" class="btn-outline-light">
+                        <i class="fas fa-compass"></i> <span data-i18n="campos.titulo">Nuestros Campos de Acción</span>
+                    </a>
+                    <button type="button" class="btn-outline-light" onclick="reopenWelcomeSplash()"
+                        title="Mostrar pantalla de bienvenida Marcos 16:15">
+                        <i class="fas fa-book-bible"></i> <span>Marcos 16:15</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-banner-frame">
+                <img src="webroot/img/pastores (2).jpg" alt="Pastores Félix Ronceros y Estefanía Ganán – Send Me Perú"
+                    data-editable-img="hero_banner">
+                <div class="hero-banner-caption">
+                    <div>
+                        <strong>Ps. Félix Ronceros & Estefanía Ganán</strong>
+                        <span>Misiones e Iglesias en los 5 Continentes</span>
+                    </div>
+                    <a href="webroot/pages/nosotros.html" class="preset-chip" style="text-decoration:none;">Conócenos
+                        &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         MURO / FEED MULTIMEDIA EN INICIO (ESTILO FACEBOOK INTEGRADO A SEND ME)
+         ===================================================================== -->
+    <section class="sendme-feed-section" id="muro-inicio">
+        <div class="container">
+
+            <!-- Aviso cuando se ingresa mediante un enlace compartido (?post=...) -->
+            <div class="shared-post-alert" id="sharedPostAlert">
+                <div>
+                    <strong style="color:var(--gold); display:block; font-size:0.85rem;">
+                        <i class="fas fa-link"></i> ENLACE DIRECTO COMPARTIDO DE SEND ME – PERÚ
+                    </strong>
+                    <span>Mostrando en primer lugar: <em id="sharedPostAlertTitle">Publicación destacada</em></span>
+                </div>
+                <button type="button" class="btn-gold" style="padding:8px 18px; font-size:0.85rem;"
+                    onclick="filterFeedByMinistry('Todos')">
+                    Ver todo el muro actualizado
+                </button>
+            </div>
+
+            <div class="feed-layout-grid">
+
+                <!-- COLUMNA IZQUIERDA: PERFIL INSTITUCIONAL & FILTROS DE MINISTERIO -->
+                <aside class="feed-sidebar-left">
+                    <div class="side-card">
+                        <div class="side-profile-cover"></div>
+                        <div class="side-profile-body">
+                            <div class="side-pastor-avatar-wrap">
+                                <img src="webroot/img/pastores (2).jpg" alt="Pastores Send Me Perú"
+                                    data-editable-img="pastores_avatar">
+                            </div>
+                            <h3>SEND ME – PERÚ</h3>
+                            <p>Organización Misionera Internacional e Interdenominacional</p>
+                            <a href="webroot/pages/nosotros.html" class="btn-ver-mas"
+                                style="width:100%; justify-content:center; padding:9px 16px; font-size:0.86rem; margin-top:0; text-decoration:none;">
+                                <i class="fas fa-church"></i> Nuestra Iglesia y Pastores
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="side-card">
+                        <div class="ministry-filter-list">
+                            <div class="ministry-filter-title">Filtrar Muro por Ministerio</div>
+                            <button type="button" class="filter-pill-btn active" data-ministry="Todos"
+                                onclick="filterFeedByMinistry('Todos')">
+                                <i class="fas fa-newspaper"></i> <span>Todas las actualizaciones</span>
+                            </button>
+                            <button type="button" class="filter-pill-btn" data-ministry="Misiones"
+                                onclick="filterFeedByMinistry('Misiones')">
+                                <i class="fas fa-globe-africa"></i> <span>Misiones Globales</span>
+                            </button>
+                            <button type="button" class="filter-pill-btn" data-ministry="Red de Joshua"
+                                onclick="filterFeedByMinistry('Red de Joshua')">
+                                <i class="fas fa-children"></i> <span>Red de Joshua (RJ)</span>
+                            </button>
+                            <button type="button" class="filter-pill-btn" data-ministry="Eventos"
+                                onclick="filterFeedByMinistry('Eventos')">
+                                <i class="fas fa-graduation-cap"></i> <span>Escuelas y Eventos</span>
+                            </button>
+                            <button type="button" class="filter-pill-btn" data-ministry="General"
+                                onclick="filterFeedByMinistry('General')">
+                                <i class="fas fa-hands-praying"></i> <span>Cultos y General</span>
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- COLUMNA CENTRAL: PUBLICADOR + FEED DINÁMICO DE VIDEOS Y FOTOS -->
+                <main>
+                    <div class="composer-card">
+                        <div class="composer-top">
+                            <img src="webroot/img/pastores (2).jpg" alt="Avatar Pastor" class="composer-avatar"
+                                id="composerAvatarImg">
+                            <button type="button" class="composer-trigger-btn" onclick="openPostPublisherModal()">
+                                ¿Qué está haciendo Send Me – Perú hoy? Publica un video, testimonio o noticia...
+                            </button>
+                        </div>
+                        <div class="composer-quick-actions">
+                            <button type="button" class="composer-quick-btn"
+                                onclick="openPostPublisherModal(null, 'video')">
+                                <i class="fas fa-video" style="color:#DC2626;"></i> <span>Subir Video / YouTube</span>
+                            </button>
+                            <button type="button" class="composer-quick-btn"
+                                onclick="openPostPublisherModal(null, 'image')">
+                                <i class="fas fa-camera" style="color:#16A34A;"></i> <span>Fotografía Misionera</span>
+                            </button>
+                            <button type="button" class="composer-quick-btn" onclick="openEventModal()">
+                                <i class="fas fa-calendar-plus" style="color:var(--gold);"></i> <span>Programar
+                                    Evento</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="feed-posts-container" id="feedPostsContainer">
+                        <!-- Renderizado dinámicamente por cms-demo.js desde localStorage -->
+                    </div>
+                </main>
+
+                <!-- COLUMNA DERECHA: PORTAL DE TRANSMISIONES & PRÓXIMOS EVENTOS -->
+                <aside class="feed-sidebar-right" id="portal-transmisiones">
+                    <div class="side-card">
+                        <div class="side-card-header">
+                            <h3><i class="fas fa-satellite-dish"></i> Portal de Transmisiones</h3>
+                            <span class="live-dot"></span>
+                        </div>
+                        <div style="padding:18px; text-align:center;">
+                            <p style="font-size:0.88rem; color:var(--text-body); margin-bottom:14px;">
+                                Conéctate a nuestras transmisiones dominicales, enseñanzas bíblicas y reportes
+                                misioneros en vivo:
+                            </p>
+                            <div style="display:flex; flex-direction:column; gap:8px;">
+                                <a href="https://www.youtube.com/@iglesiasendme" target="_blank"
+                                    rel="noopener noreferrer" class="btn-gold"
+                                    style="justify-content:center; padding:10px 16px; font-size:0.88rem;">
+                                    <i class="fab fa-youtube"></i> Canal Oficial YouTube Live
+                                </a>
+                                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank"
+                                    rel="noopener noreferrer" class="btn-ver-mas"
+                                    style="justify-content:center; padding:9px 16px; font-size:0.86rem; margin-top:0; text-decoration:none;">
+                                    <i class="fab fa-facebook"></i> Transmisiones en Facebook
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="side-card">
+                        <div class="side-card-header">
+                            <h3><i class="fas fa-calendar-days"></i> Próximos Eventos</h3>
+                            <button type="button" class="preset-chip admin-only-btn"
+                                style="background:var(--gold); color:var(--navy-dark); border:none;"
+                                onclick="openEventModal()" title="Agregar evento">
+                                <i class="fas fa-plus"></i> Nuevo
+                            </button>
+                        </div>
+                        <div class="upcoming-events-list" id="upcomingEventsList">
+                            <!-- Renderizado dinámicamente por cms-demo.js -->
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN VISIÓN, MISIÓN Y PASIÓN (MATEO 20:28) + NUESTROS PASTORES
+         ===================================================================== -->
+    <section class="about-us" id="identidad-institucional">
+        <div class="container">
+            <div style="text-align:center;">
+                <span class="section-eyebrow">Identidad Misionera</span>
+                <h2 class="main-title" data-i18n="hero.titulo">
+                    Organización Misionera Internacional <br> “SEND ME – PERÚ”
+                </h2>
+            </div>
+
+            <div class="somos-lead-box">
+                <strong style="color:var(--navy);" data-i18n="hero.somos_label">Somos:</strong>
+                <span data-i18n="hero.somos_text">una Organización Misionera Internacional e Inter Denominacional, sin
+                    fines de lucro.</span>
+            </div>
+
+            <div class="vmp-cards-grid">
+                <div class="vmp-card">
+                    <div class="vmp-icon"><i class="fas fa-eye"></i></div>
+                    <h3 data-i18n="hero.vision_label">Nuestra Visión:</h3>
+                    <p data-i18n="hero.vision_text">Concientizar e involucrar a la Iglesia en cumplir “La Gran Comisión”
+                    </p>
+                </div>
+
+                <div class="vmp-card">
+                    <div class="vmp-icon"><i class="fas fa-people-arrows"></i></div>
+                    <h3 data-i18n="hero.mision_label">Nuestra Misión:</h3>
+                    <p data-i18n="hero.mision_text">Identificar, Levantar, Potenciar, Capacitar y Comisionar nuevos
+                        líderes, discípulos hacedores de nuevos discípulos.</p>
+                </div>
+
+                <div class="vmp-card">
+                    <div class="vmp-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3 data-i18n="hero.pasion_label">Nuestra Pasión:</h3>
+                    <p data-i18n="hero.pasion_text">El Servicio, tal como lo cita la Biblia en (Mateo 20:28).</p>
+                </div>
+            </div>
+
+            <!-- Tarjeta destacada de Nuestros Pastores con foto editable en vivo -->
+            <div class="pastors-section" style="margin-top:48px; border:1px solid var(--border-light);">
+                <div class="pastors-grid">
+                    <div class="pastor-img-col">
+                        <img src="webroot/img/nuestro-pastores.jpg" alt="Pastores Félix Ronceros y Estefanía Ganán"
+                            data-editable-img="pastores_main">
+                    </div>
+                    <div class="pastor-text-col">
+                        <h2 data-i18n="nosotros.pastores_titulo">Nuestros Pastores:</h2>
+                        <div class="pastor-names">
+                            <p data-i18n="nosotros.pastores_nombres"><strong>Félix Ronceros</strong>, nacional de Perú y
+                                <strong>Estefanía Ganán</strong>, nacional de Ecuador.</p>
+                            <p style="margin-top:6px;">
+                                <span data-i18n="nosotros.pastores_llamado">Quienes en obediencia a su llamado al
+                                    ministerio, ambos dijeron ...</span>
+                                <em style="color:#B45309; font-weight:700;" data-i18n="nosotros.pastores_cita">¡Heme
+                                    aquí, envíame a mí! ... (Isaías 6:8)</em>
+                            </p>
+                        </div>
+                        <div class="pastor-bio">
+                            <p data-i18n="nosotros.pastores_bio">Honramos su labor misionera, por los 5 continentes,
+                                capacitando líderes y pastores, levantando y enviando nuevos obreros transculturales,
+                                juntamente desarrollan su labor de plantación de iglesias, enviadoras y receptoras de
+                                misioneros.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         NUESTROS CAMPOS DE ACCIÓN (ALCANZANDO, CAPACITANDO, COMISIONANDO)
+         ===================================================================== -->
+    <section class="action-fields" id="campos-inicio">
+        <div class="container">
+            <span class="section-eyebrow">Labor Global</span>
+            <h2 class="section-title" data-i18n="campos.titulo">Nuestros Campos de Acción</h2>
+
+            <div class="fields-grid">
+
+                <!-- 1. ALCANZANDO (Diseño en Cruz institucional conservado y modernizado) -->
+                <div class="field-column">
+                    <h3 data-i18n="campos.alcanzando">Alcanzando</h3>
+                    <div class="cross-layout">
+                        <div class="img-wrap" onclick="openModal('modal-america')">
+                            <img src="webroot/img/america.jpg" alt="Send Me en América"
+                                data-editable-img="campo_america">
+                            <div class="img-overlay"><span data-i18n="overlay.america">Send Me en América</span></div>
+                        </div>
+                        <div class="middle-row">
+                            <div class="img-wrap" onclick="openModal('modal-europa')">
+                                <img src="webroot/img/europa.jpg" alt="Send Me en Europa"
+                                    data-editable-img="campo_europa">
+                                <div class="img-overlay"><span data-i18n="overlay.europa">Send Me en Europa</span></div>
+                            </div>
+                            <div class="img-wrap" onclick="openModal('modal-asia')">
+                                <img src="webroot/img/asia.jpg" alt="Send Me en Asia" data-editable-img="campo_asia">
+                                <div class="img-overlay"><span data-i18n="overlay.asia">Send Me en Asia</span></div>
+                            </div>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('modal-africa')">
+                            <img src="webroot/img/africa.jpg" alt="Send Me en África" data-editable-img="campo_africa">
+                            <div class="img-overlay"><span data-i18n="overlay.africa">Send Me en África</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. CAPACITANDO (Escuela de Misiones, Red de Joshua, Red de Discípulos, Seminario Bíblico) -->
+                <div class="field-column">
+                    <h3 data-i18n="campos.capacitando">Capacitando</h3>
+                    <div class="vertical-stack">
+                        <div class="img-wrap" onclick="openModal('modal-escuela')">
+                            <img src="webroot/img/missions-school.jpg" alt="Escuela de Misiones"
+                                data-editable-img="campo_escuela">
+                            <div class="img-overlay"><span data-i18n="overlay.escuela">Escuela de Misiones</span></div>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('modal-rj')">
+                            <img src="webroot/img/rj.jpg" alt="Red de Joshua" data-editable-img="campo_rj">
+                            <div class="img-overlay"><span data-i18n="overlay.rj">Red de Joshua</span></div>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('modal-rd')">
+                            <img src="webroot/img/rd.jpg" alt="Red de Discípulos" data-editable-img="campo_rd">
+                            <div class="img-overlay"><span data-i18n="overlay.rd">Red de Discípulos</span></div>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('modal-seminario')">
+                            <img src="webroot/img/bible-school.jpg" alt="Seminario Bíblico"
+                                data-editable-img="campo_seminario">
+                            <div class="img-overlay"><span data-i18n="overlay.seminario">Seminario Bíblico</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. COMISIONANDO (Agencia Misionera y Proyecto Nehemías) -->
+                <div class="field-column">
+                    <h3 data-i18n="campos.comisionando">Comisionando</h3>
+                    <div class="vertical-spread">
+                        <div class="img-wrap" onclick="openModal('modal-agencia')">
+                            <img src="webroot/img/agencia.jpg" alt="Agencia Misionera"
+                                data-editable-img="campo_agencia">
+                            <div class="img-overlay"><span data-i18n="overlay.agencia">Agencia Misionera</span></div>
+                        </div>
+                        <div class="img-wrap" onclick="openModal('modal-nehemias')">
+                            <img src="webroot/img/nehemias.jpg" alt="Proyecto Nehemías"
+                                data-editable-img="campo_nehemias">
+                            <div class="img-overlay"><span data-i18n="overlay.nehemias">Proyecto Nehemías</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FUNDAMENTOS DE FE (16 VERDADES FUNDAMENTALES)
+         ===================================================================== -->
+    <section class="fundamentos-section" id="fundamentos-fe">
+        <div class="container">
+            <div class="fundamentos-header">
+                <h2 data-i18n="fundamentos.titulo">FUNDAMENTOS DE FE</h2>
+                <p data-i18n="fundamentos.subtitulo">Declaración de las 16 verdades fundamentales</p>
+            </div>
+
+            <div class="fundamentos-grid">
+                <div class="fundamento-item"><span class="f-number">1</span><span class="f-text"
+                        data-i18n="fundamentos.p1">La inspiración de las Escrituras</span></div>
+                <div class="fundamento-item"><span class="f-number">2</span><span class="f-text"
+                        data-i18n="fundamentos.p2">El único Dios verdadero</span></div>
+                <div class="fundamento-item"><span class="f-number">3</span><span class="f-text"
+                        data-i18n="fundamentos.p3">La deidad del Señor Jesucristo</span></div>
+                <div class="fundamento-item"><span class="f-number">4</span><span class="f-text"
+                        data-i18n="fundamentos.p4">La caída del hombre</span></div>
+                <div class="fundamento-item"><span class="f-number">5</span><span class="f-text"
+                        data-i18n="fundamentos.p5">La salvación del hombre</span></div>
+                <div class="fundamento-item"><span class="f-number">6</span><span class="f-text"
+                        data-i18n="fundamentos.p6">Las ordenanzas de la iglesia</span></div>
+                <div class="fundamento-item"><span class="f-number">7</span><span class="f-text"
+                        data-i18n="fundamentos.p7">El bautismo en el Espíritu Santo</span></div>
+                <div class="fundamento-item"><span class="f-number">8</span><span class="f-text"
+                        data-i18n="fundamentos.p8">La evidencia física inicial del bautismo en el Espíritu Santo</span>
+                </div>
+                <div class="fundamento-item"><span class="f-number">9</span><span class="f-text"
+                        data-i18n="fundamentos.p9">La santificación</span></div>
+                <div class="fundamento-item"><span class="f-number">10</span><span class="f-text"
+                        data-i18n="fundamentos.p10">La Iglesia y su misión</span></div>
+                <div class="fundamento-item"><span class="f-number">11</span><span class="f-text"
+                        data-i18n="fundamentos.p11">El ministerio</span></div>
+                <div class="fundamento-item"><span class="f-number">12</span><span class="f-text"
+                        data-i18n="fundamentos.p12">Sanidad divina</span></div>
+                <div class="fundamento-item"><span class="f-number">13</span><span class="f-text"
+                        data-i18n="fundamentos.p13">La esperanza bienaventurada</span></div>
+                <div class="fundamento-item"><span class="f-number">14</span><span class="f-text"
+                        data-i18n="fundamentos.p14">El reino milenario de Cristo</span></div>
+                <div class="fundamento-item"><span class="f-number">15</span><span class="f-text"
+                        data-i18n="fundamentos.p15">El juicio final</span></div>
+                <div class="fundamento-item"><span class="f-number">16</span><span class="f-text"
+                        data-i18n="fundamentos.p16">Los cielos nuevos y la tierra nueva</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         MODALES DE LOS 10 CAMPOS DE ACCIÓN
+         ===================================================================== -->
+    <div class="modal modal-index" id="modal-america">
+        <button class="close-btn-floating" onclick="closeModal('modal-america')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.america_title">Misiones en el Continente Americano</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/america.jpg" alt="América"
+                        data-editable-img="campo_america"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.america_sub">Red Internacional de Pastores - América.</h4>
+                    <p data-i18n="modal.america_text">Es una extensión de la Organización Misionera Internacional “SEND
+                        ME”, en pos de seguir trabajando en todo el continente americano, de manera interdenominacional,
+                        con pastores y sus respectivas congregaciones, fomentando la UNIDAD del Cuerpo de Cristo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-europa">
+        <button class="close-btn-floating" onclick="closeModal('modal-europa')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.europa_title">Misiones en el Continente Europeo</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/europa.jpg" alt="Europa"
+                        data-editable-img="campo_europa"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.europa_sub">Red Internacional de Pastores - Europa.</h4>
+                    <p data-i18n="modal.europa_text">Es una extensión de la Organización Misionera Internacional “SEND
+                        ME”, en pos de seguir trabajando en todo el continente europeo, de manera interdenominacional,
+                        con pastores y sus respectivas congregaciones, fomentando la UNIDAD del Cuerpo de Cristo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-asia">
+        <button class="close-btn-floating" onclick="closeModal('modal-asia')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.asia_title">Misiones en el Continente Asiático</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/asia.jpg" alt="Asia"
+                        data-editable-img="campo_asia"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.asia_sub">Red Internacional de Pastores - Asia.</h4>
+                    <p data-i18n="modal.asia_text">Es una extensión de la Organización Misionera Internacional “SEND
+                        ME”, en pos de seguir trabajando en todo el continente asiático, de manera interdenominacional,
+                        con pastores y sus respectivas congregaciones, fomentando la UNIDAD del Cuerpo de Cristo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-africa">
+        <button class="close-btn-floating" onclick="closeModal('modal-africa')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.africa_title">Misiones en el Continente Africano</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/africa.jpg" alt="África"
+                        data-editable-img="campo_africa"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.africa_sub">Red Internacional de Pastores - África.</h4>
+                    <p data-i18n="modal.africa_text">Es una extensión de la Organización Misionera Internacional “SEND
+                        ME”, en pos de seguir trabajando en todo el continente africano, de manera interdenominacional,
+                        con pastores y sus respectivas congregaciones, fomentando la UNIDAD del Cuerpo de Cristo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-escuela">
+        <button class="close-btn-floating" onclick="closeModal('modal-escuela')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.escuela_title">Escuela de Misiones</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/missions-school.jpg" alt="Escuela de Misiones"
+                        data-editable-img="campo_escuela"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.escuela_sub">La Escuela Internacional de Misiones Transculturales “SEND ME
+                        MISSIONS SCHOOL - S.M.S”</h4>
+                    <p data-i18n="modal.escuela_text">Es parte del área formativa de la organización, con el fin de
+                        capacitar en el ámbito cognitivo y actitudinal de los nuevos obreros al campo (misioneros).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-rj">
+        <button class="close-btn-floating" onclick="closeModal('modal-rj')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.rj_title">Red de Joshua</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/rj.jpg" alt="Red de Joshua"
+                        data-editable-img="campo_rj"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.rj_sub">La Red Internacional de Joshua - RJ.</h4>
+                    <p data-i18n="modal.rj_text">Es una extensión de la Organización Misionera Internacional “SEND ME”,
+                        la cual tiene por objetivo, LAS NUEVAS GENERACIONES, plantando en ellos un cimiento basado en
+                        valores y principios bíblicos.</p>
+                    <a href="webroot/pages/campos_accion.html" class="btn-ver-mas" style="text-decoration:none;">Ver
+                        sedes de RJ &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-rd">
+        <button class="close-btn-floating" onclick="closeModal('modal-rd')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.rd_title">Red de Discípulos</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/rd.jpg" alt="Red de Discípulos"
+                        data-editable-img="campo_rd"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.rd_sub">La Red Internacional de Discípulos - RD.</h4>
+                    <p data-i18n="modal.rd_text">Es una extensión de la Organización Misionera Internacional “SEND ME”,
+                        la cual tiene por objetivo, el hacer, DISCÍPULOS DE CRISTO, HACEDORES DE NUEVOS DISCÍPULOS.</p>
+                    <a href="webroot/pages/campos_accion.html" class="btn-ver-mas" style="text-decoration:none;">Ver
+                        sedes de RD &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-seminario">
+        <button class="close-btn-floating" onclick="closeModal('modal-seminario')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.seminario_title">Seminario Bíblico</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/bible-school.jpg" alt="Seminario Bíblico"
+                        data-editable-img="campo_seminario"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.seminario_sub">El Seminario Bíblico “SEND ME BIBLE SCHOOL - S.B.S”</h4>
+                    <p data-i18n="modal.seminario_text">Es parte del área formativa de la organización, con el fin de
+                        capacitar de manera más profunda a la iglesia en general (a través de diversos cursos). A la vez
+                        está dirigido a los líderes, obreros y pastores que anhelan una formación teológica de nivel
+                        superior.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-agencia">
+        <button class="close-btn-floating" onclick="closeModal('modal-agencia')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.agencia_title">Agencia Misionera</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/agencia.jpg" alt="Agencia Misionera"
+                        data-editable-img="campo_agencia"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.agencia_sub">La Agencia Misionera Internacional - AMI.</h4>
+                    <p data-i18n="modal.agencia_text">Es una extensión de la Organización Misionera Internacional “SEND
+                        ME”, la cual tiene por objetivo, el envío y recepciones de misioneros a nivel mundial.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-nehemias">
+        <button class="close-btn-floating" onclick="closeModal('modal-nehemias')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.nehemias_title">Proyecto Nehemías</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="webroot/img/nehemias.jpg" alt="Proyecto Nehemías"
+                        data-editable-img="campo_nehemias"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.nehemias_sub">El Proyecto Nehemías</h4>
+                    <p data-i18n="modal.nehemias_text">Es una extensión de la Organización Misionera Internacional “SEND
+                        ME”, la cual tiene por objetivo, la ayuda social, en el ámbito de salud, psicológico,
+                        educacional y espiritual.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+
+    <!-- =====================================================================
+         PIE DE PÁGINA INSTITUCIONAL
+         ===================================================================== -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <h3 data-i18n="footer.titulo">Organización Misionera Internacional</h3>
+            <img src="webroot/img/logo.png" alt="Logo Send Me – Perú" class="footer-logo">
+
+            <p data-i18n="footer.siguenos">Síganos a través de nuestras redes sociales:</p>
+            <div class="social-icons">
+                <a href="https://www.tiktok.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon tiktok" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank"
+                    rel="noopener noreferrer" class="icon facebook" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://www.youtube.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon youtube" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://wa.me/51961349393" target="_blank" rel="noopener noreferrer" class="icon whatsapp"
+                    aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/felixestefaniaronceros/" target="_blank" rel="noopener noreferrer"
+                    class="icon instagram" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+            <div class="footer-bottom-copy">
+                © Organización Misionera Internacional “SEND ME – PERÚ” • Mz DD Lte A1, El Palomar, Jicamarca, Lima –
+                Perú
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top" id="scrollTopBtn" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="webroot/js/scripts.js"></script>
+    <script src="webroot/js/traducciones.js"></script>
+    <script src="webroot/js/cms-demo.js"></script>
+</body>
+
+</html>

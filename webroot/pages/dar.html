@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo Apoyarnos | Send Me – Perú</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="shortcut icon" href="../../logo.ico" type="image/x-icon">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="../../index.html#muro-inicio">
+                    <img src="../img/logo.png" alt="Logo Send Me" class="logo-img">
+                    <div class="logo-brand-text">
+                        <span class="logo-brand-title">SEND ME – PERÚ</span>
+                        <span class="logo-brand-sub">Org. Misionera Internacional</span>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a class="nav-menu-a" href="../../index.html#muro-inicio" data-i18n="nav.inicio">-Inicio-</a></li>
+                    <li><a class="nav-menu-a" href="nosotros.html" data-i18n="nav.nosotros">-Nuestra Iglesia-</a></li>
+                    <li><a class="nav-menu-a" href="campos_accion.html" data-i18n="nav.campos">-Campos de Acción-</a></li>
+                    <li><a class="nav-menu-a" href="eventos.html" data-i18n="nav.eventos">-Eventos-</a></li>
+                    <li id="darContainer">
+                        <a class="nav-menu-a active" href="dar.html" data-i18n="nav.dar">-Como apoyarnos-</a>
+                        <div id="darMenu" class="dar-dropdown-custom">
+                            <a href="dar.html" data-i18n="nav.financiamiento">Financieramente</a>
+                            <a href="donar_objetos.html" data-i18n="nav.materialismo">Materialmente</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="lang-dropdown-container">
+                <button class="lang-globe-btn" id="langToggle" aria-label="Cambiar idioma">
+                    <i class="fas fa-globe"></i>
+                </button>
+                <div class="lang-dropdown-menu" id="langMenu">
+                    <button onclick="cambiarIdioma('es')" class="lang-option active">Español</button>
+                    <button onclick="cambiarIdioma('en')" class="lang-option">English</button>
+                    <button onclick="cambiarIdioma('fr')" class="lang-option">Français</button>
+                    <button onclick="cambiarIdioma('pt')" class="lang-option">Português</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-title-bar">
+        <div class="container">
+            <h1 data-i18n="dar.titulo">Dar</h1>
+        </div>
+    </div>
+
+    <section class="donate-section">
+        <div class="container">
+            <span class="section-eyebrow">Sembrando en las Misiones</span>
+            <h2 style="font-size:2rem; margin-bottom:36px;">Apoyo Financiero a la Gran Comisión</h2>
+            <div class="donate-grid">
+                <div class="donate-card" onclick="openModal('modal-western')">
+                    <div class="donate-icon">
+                        <img src="../img/westerUnion.png" alt="Western Union" class="donate-img">
+                    </div>
+                    <h3 data-i18n="dar.western_title">Western Union</h3>
+                    <p class="donate-text">
+                        <span data-i18n="dar.western_text">Realiza tu donación internacional de manera rápida y segura.</span>
+                        <br><br>
+                        <span class="donate-link"><span data-i18n="dar.btn_detalles">Ver detalles</span> &rarr;</span>
+                    </p>
+                </div>
+
+                <div class="donate-card" onclick="openModal('modal-paypal')">
+                    <div class="donate-icon">
+                        <i class="fab fa-paypal"></i>
+                    </div>
+                    <h3 data-i18n="dar.paypal_title">PayPal</h3>
+                    <p class="donate-text">
+                        <span data-i18n="dar.paypal_text">Dona en línea usando tu cuenta de PayPal o tarjeta de crédito.</span>
+                        <br><br>
+                        <span class="donate-link"><span data-i18n="dar.btn_donar">Donar ahora</span> &rarr;</span>
+                    </p>
+                </div>
+
+                <div class="donate-card" onclick="openModal('modal-yape')">
+                    <div class="donate-icon">
+                        <img src="../img/yape.png" alt="Yape y Plin" class="donate-img">
+                    </div>
+                    <h3 data-i18n="dar.yape_title">Yape / Plin & BCP</h3>
+                    <p class="donate-text">
+                        <span data-i18n="dar.yape_text">Envía tu ofrenda directamente desde tu celular usando QR o número.</span>
+                        <br><br>
+                        <span class="donate-link"><span data-i18n="dar.btn_qr">Ver QR</span> &rarr;</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal modal-index" id="modal-western" style="max-width:560px;">
+        <button class="close-btn-floating" onclick="closeModal('modal-western')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="dar.western_title">Western Union</h3>
+        </div>
+        <div class="modal-content-body">
+            <p class="modal-message" data-i18n="dar.western_msg">Tu generosidad no tiene fronteras. Gracias por ser parte del cambio desde donde estés.</p>
+            <div class="donation-details-box">
+                <p>
+                    <strong data-i18n="dar.label_beneficiario">Beneficiario:</strong><br>
+                    <span class="highlight-text">Felix Carlos Ronceros Salhuana</span>
+                </p>
+                <hr style="margin:14px 0; border:0; border-top:1px solid var(--border-light);">
+                <p>
+                    <strong data-i18n="dar.label_ubicacion">Ubicación:</strong><br>
+                    <span class="highlight-text">Lima, Perú</span>
+                </p>
+            </div>
+            <p class="small-note" data-i18n="dar.western_note">Acércate a una agencia de Western Union y usa estos datos para realizar tu envío.</p>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-paypal" style="max-width:560px;">
+        <button class="close-btn-floating" onclick="closeModal('modal-paypal')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="dar.paypal_title">PayPal</h3>
+        </div>
+        <div class="modal-content-body">
+            <p class="modal-message" data-i18n="dar.paypal_msg">Rápido, seguro y global. Tu aporte digital se transforma en ayuda real.</p>
+            <div class="paypal-container">
+                <i class="fab fa-paypal paypal-logo-large"></i>
+                <p class="paypal-user">@Felix Ronceros</p>
+                <a href="https://www.paypal.com/" target="_blank" rel="noopener noreferrer" class="btn-paypal-action">
+                    <span data-i18n="dar.btn_ir_paypal">Ir a PayPal</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-wide" id="modal-yape">
+        <button class="close-btn-floating" onclick="closeModal('modal-yape')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="dar.yape_title">Yape / Plin & BCP</h3>
+        </div>
+        <div class="modal-content-body">
+            <p class="modal-message" data-i18n="dar.yape_msg">Escanea, dona y bendice. ¡La tecnología al servicio del amor al prójimo!</p>
+            <div class="payment-split">
+                <div class="payment-col col-bank">
+                    <h4 class="method-title">Depósito BCP</h4>
+                    <div class="bank-details">
+                        <div class="bank-item">
+                            <strong class="currency-soles">Cta. Ahorros Soles (S/):</strong>
+                            <span class="account-number">193-235949600-91</span>
+                            <button class="copy-btn" onclick="copyToClipboard('19323594960091')" title="Copiar"><i class="far fa-copy"></i></button>
+                        </div>
+                        <div class="bank-item">
+                            <strong class="currency-dollars">Cta. Ahorros Dólares ($):</strong>
+                            <span class="account-number">191-075265361-60</span>
+                            <button class="copy-btn" onclick="copyToClipboard('19107526536160')" title="Copiar"><i class="far fa-copy"></i></button>
+                        </div>
+                        <div class="bank-beneficiary" style="margin-top:12px;">
+                            <small>Beneficiario:</small><br>
+                            <strong>Felix Carlos Ronceros S.</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-divider"></div>
+                <div class="payment-col col-qr">
+                    <h4 class="method-title">Yape / Plin</h4>
+                    <div class="qr-wrapper">
+                        <img src="../img/yape_qr.jpeg" alt="QR Yape Plin" class="qr-image">
+                    </div>
+                    <p class="account-holder">
+                        <i class="fas fa-mobile-alt"></i> Felix Carlos Ronceros S.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <h3 data-i18n="footer.titulo">Organización Misionera Internacional</h3>
+            <img src="../img/logo.png" alt="Logo Mundo" class="footer-logo">
+            <p data-i18n="footer.siguenos">Síganos a través de nuestras redes sociales:</p>
+            <div class="social-icons">
+                <a href="https://www.tiktok.com/@iglesiasendme" target="_blank" rel="noopener noreferrer" class="icon tiktok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank" rel="noopener noreferrer" class="icon facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@iglesiasendme" target="_blank" rel="noopener noreferrer" class="icon youtube"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/51961349393" target="_blank" rel="noopener noreferrer" class="icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/iglesiasendme/" target="_blank" rel="noopener noreferrer" class="icon instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-bottom-copy">
+                © Organización Misionera Internacional “SEND ME – PERÚ”
+            </div>
+        </div>
+    </footer>
+    
+    <a href="#" class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="../js/scripts.js"></script>
+    <script src="../js/traducciones.js"></script>
+    <script src="../js/cms-demo.js"></script>
+</body>
+</html>

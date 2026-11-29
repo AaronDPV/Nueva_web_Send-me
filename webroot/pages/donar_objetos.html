@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donar Objetos | Send Me – Perú</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="shortcut icon" href="../../logo.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="../../index.html#muro-inicio">
+                    <img src="../img/logo.png" alt="Logo Send Me" class="logo-img">
+                    <div class="logo-brand-text">
+                        <span class="logo-brand-title">SEND ME – PERÚ</span>
+                        <span class="logo-brand-sub">Org. Misionera Internacional</span>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
+
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a class="nav-menu-a" href="../../index.html#muro-inicio" data-i18n="nav.inicio">-Inicio-</a>
+                    </li>
+                    <li><a class="nav-menu-a" href="nosotros.html" data-i18n="nav.nosotros">-Nuestra Iglesia-</a></li>
+                    <li><a class="nav-menu-a" href="campos_accion.html" data-i18n="nav.campos">-Campos de Acción-</a>
+                    </li>
+                    <li><a class="nav-menu-a" href="eventos.html" data-i18n="nav.eventos">-Eventos-</a></li>
+                    <li id="darContainer">
+                        <a class="nav-menu-a active" href="dar.html" data-i18n="nav.dar">-Como apoyarnos-</a>
+                        <div id="darMenu" class="dar-dropdown-custom">
+                            <a href="dar.html" data-i18n="nav.financiamiento">Financieramente</a>
+                            <a href="donar_objetos.html" data-i18n="nav.materialismo">Materialmente</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="lang-dropdown-container">
+                <button class="lang-globe-btn" id="langToggle" aria-label="Cambiar idioma">
+                    <i class="fas fa-globe"></i>
+                </button>
+                <div class="lang-dropdown-menu" id="langMenu">
+                    <button onclick="cambiarIdioma('es')" class="lang-option active">Español</button>
+                    <button onclick="cambiarIdioma('en')" class="lang-option">English</button>
+                    <button onclick="cambiarIdioma('fr')" class="lang-option">Français</button>
+                    <button onclick="cambiarIdioma('pt')" class="lang-option">Português</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="donation-hero">
+        <div class="container hero-content-split">
+            <div class="hero-text">
+                <h1 data-i18n="donar_obj.titulo">Supliendo Necesidades con Amor</h1>
+                <p data-i18n="donar_obj.subtitulo">Tu ropa en desuso, juguetes o alimentos pueden ser el milagro que una
+                    familia está esperando. ¡Ayúdanos a recolectar esperanza!</p>
+                <a href="#puntos-acopio" class="cta-button">Ver dónde dejar donaciones</a>
+            </div>
+            <div class="hero-illustration" id="heroSlider">
+                <img src="../img/cristian.png" class="slide active" alt="Donación 1">
+                <img src="../img/dar.jpg" class="slide" alt="Donación 2">
+                <img src="../img/cubaDona.jpg" class="slide" alt="Donación 3">
+                <img src="../img/cubaDona2.jpg" class="slide" alt="Donación 4">
+
+                <button class="slider-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+                <button class="slider-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+            </div>
+        </div>
+        <div class="wave-bottom">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffffff" fill-opacity="1"
+                    d="M0,192L80,186.7C160,181,320,171,480,181.3C640,192,800,224,960,229.3C1120,235,1280,213,1360,202.7L1440,192L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z">
+                </path>
+            </svg>
+        </div>
+    </section>
+
+    <section class="accepted-section container">
+        <h2 class="section-title-center" data-i18n="donar_obj.aceptado_titulo">Lista de Donaciones Aceptadas</h2>
+        <p class="section-subtitle-center" data-i18n="donar_obj.aceptado_desc">Por favor asegúrese de que los artículos
+            usados estén limpios y en buen estado.</p>
+
+        <div class="checklist-grid">
+            <ul class="check-column">
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_ropa">Ropa para niños y adultos
+                        (limpia y sin roturas)</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_zapatos">Zapatos en buen estado
+                        (pares completos)</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_abrigos">Abrigos, casacas y
+                        chompas</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_utiles">Útiles escolares
+                        (cuadernos, lápices, mochilas, etc)</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_juguetes">Juguetes completos (no
+                        bélicos)</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_muebles">Muebles en buen estado
+                        (sillas, camas, camarotes, escritórios, etc)</span></li>
+            </ul>
+            <ul class="check-column">
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_alimentos">Alimentos no
+                        perecibles (arroz, azúcar, conservas, etc)</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_higiene">Artículos de higiene
+                        (jabón, pasta dental, pañales, etc)</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_cama">Mantas, sábanas y toallas
+                        limpias</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_biblias">Biblias y literatura
+                        cristiana</span></li>
+                <li><i class="fas fa-check-circle"></i> <span data-i18n="donar_obj.item_music">Instrumentos musicales
+                        pequeños</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="rejected-section">
+        <div class="container">
+            <h2 class="section-title-center error-color" data-i18n="donar_obj.no_aceptado_titulo">Artículos que NO
+                podemos recibir</h2>
+
+            <div class="checklist-grid rejected-grid">
+                <ul class="cross-column">
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_ropa_int">Ropa interior usada
+                            o trajes de baño</span></li>
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_sucia">Ropa sucia, rota o con
+                            moho</span></li>
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_juguetes">Juguetes rotos o
+                            incompletos</span></li>
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_muebles">Muebles grandes
+                            dañados o sofas Rotos</span></li>
+                </ul>
+                <ul class="cross-column">
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_comida">Comida vencida o
+                            envases abiertos</span></li>
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_electro">Electrodomésticos
+                            malogrados</span></li>
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_medicina">Medicamentos
+                            vencidos</span></li>
+                    <li><i class="fas fa-times-circle"></i> <span data-i18n="donar_obj.no_peligro">Materiales peligrosos
+                            o inflamables</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="puntos-acopio" class="location-section container">
+        <div class="location-card">
+            <div class="location-info">
+                <h3 data-i18n="donar_obj.donde_titulo">¿Dónde dejar tus donaciones?</h3>
+                <p style="margin-bottom:14px;">
+                    <strong data-i18n="donar_obj.sede_label">Sede Principal:</strong><br>
+                    <span>Mz DD Lte A1, Palomar, Jicamarca, Lima Perú</span>
+                </p>
+                <p style="margin-bottom:18px;">
+                    <strong data-i18n="donar_obj.horario_label">Horarios de recepción:</strong><br>
+                    <span data-i18n="donar_obj.horario_val">Lunes a Viernes: 9am - 5pm | Domingos: En cultos</span>
+                </p>
+                <hr style="border:0; border-top:1px solid var(--border-light);">
+                <div class="contact-mini">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <small data-i18n="donar_obj.coordinar">Para donaciones grandes, coordina con:</small>
+                        <p><strong>Msa. Gaby Portugal</strong> – <a href="https://wa.me/51961349393" target="_blank"
+                                rel="noopener noreferrer" style="color:var(--navy); font-weight:700;">+51 961 349
+                                393</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="location-map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d975.9485904224435!2d-76.95040299499733!3d-11.919394638168365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105db386c26e147%3A0xeb2cf9be55f0c6c6!2sEl%20Palomar%20Jicamarca%20Anexo%2022!5e0!3m2!1ses-419!2spe!4v1767194257312!5m2!1ses-419!2spe"
+                    width="100%" height="100%" style="border:0; min-height:320px;" allowfullscreen=""
+                    loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <div id="overlay"></div>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <h3 data-i18n="footer.titulo">Organización Misionera Internacional</h3>
+            <img src="../img/logo.png" alt="Logo Mundo" class="footer-logo">
+            <p data-i18n="footer.siguenos">Síganos a través de nuestras redes sociales:</p>
+            <div class="social-icons">
+                <a href="https://www.tiktok.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon tiktok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank"
+                    rel="noopener noreferrer" class="icon facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon youtube"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/51961349393" target="_blank" rel="noopener noreferrer" class="icon whatsapp"><i
+                        class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/iglesiasendme/" target="_blank" rel="noopener noreferrer"
+                    class="icon instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-bottom-copy">
+                © Organización Misionera Internacional “SEND ME – PERÚ”
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="../js/scripts.js"></script>
+    <script src="../js/traducciones.js"></script>
+    <script src="../js/slider.js"></script>
+    <script src="../js/cms-demo.js"></script>
+</body>
+
+</html>

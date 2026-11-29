@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Iglesia | Send Me – Perú</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="shortcut icon" href="../../logo.ico" type="image/x-icon">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="../../index.html#muro-inicio">
+                    <img src="../img/logo.png" alt="Logo Send Me" class="logo-img">
+                    <div class="logo-brand-text">
+                        <span class="logo-brand-title">SEND ME – PERÚ</span>
+                        <span class="logo-brand-sub">Org. Misionera Internacional</span>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a class="nav-menu-a" href="../../index.html#muro-inicio" data-i18n="nav.inicio">-Inicio-</a></li>
+                    <li><a class="nav-menu-a active" href="nosotros.html" data-i18n="nav.nosotros">-Nuestra Iglesia-</a></li>
+                    <li><a class="nav-menu-a" href="campos_accion.html" data-i18n="nav.campos">-Campos de Acción-</a></li>
+                    <li><a class="nav-menu-a" href="eventos.html" data-i18n="nav.eventos">-Eventos-</a></li>
+                    <li id="darContainer">
+                        <a class="nav-menu-a" href="dar.html" data-i18n="nav.dar">-Como apoyarnos-</a>
+                        <div id="darMenu" class="dar-dropdown-custom">
+                            <a href="dar.html" data-i18n="nav.financiamiento">Financieramente</a>
+                            <a href="donar_objetos.html" data-i18n="nav.materialismo">Materialmente</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="lang-dropdown-container">
+                <button class="lang-globe-btn" id="langToggle" aria-label="Cambiar idioma">
+                    <i class="fas fa-globe"></i>
+                </button>
+                <div class="lang-dropdown-menu" id="langMenu">
+                    <button onclick="cambiarIdioma('es')" class="lang-option active">Español</button>
+                    <button onclick="cambiarIdioma('en')" class="lang-option">English</button>
+                    <button onclick="cambiarIdioma('fr')" class="lang-option">Français</button>
+                    <button onclick="cambiarIdioma('pt')" class="lang-option">Português</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-title-bar">
+        <div class="container">
+            <h1 data-i18n="nosotros.titulo_header">Nuestra Iglesia</h1>
+        </div>
+    </div>
+
+    <section class="welcome-section container">
+        <h2 class="welcome-title" data-i18n="nosotros.bienvenidos">¡Bienvenidos a casa!</h2>
+        <div style="display:inline-block; position:relative; max-width:100%;">
+            <img src="../img/nuestra_iglesia.jpeg" alt="Congregación Send Me" class="welcome-img-large" data-editable-img="nosotros_portada">
+        </div>
+    </section>
+
+    <section class="history-section container">
+        <div class="history-grid">
+            <div class="history-image-col" style="position:relative;">
+                <img src="../img/iglesia-antes.jpg" alt="Inicios de la iglesia" data-editable-img="nosotros_historia">
+            </div>
+            <div class="history-text-col">
+                <div class="text-box-bordered">
+                    <h3 data-i18n="nosotros.historia_titulo">Nuestros Inicios.</h3>
+                    <p data-i18n="nosotros.historia_p1">Luego de tantos viajes misioneros, fuera del país, capacitando a misioneros e iglesias, el Señor, nos pidió, establecernos y plantar una iglesia en Lima-Perú.</p>
+                    <p data-i18n="nosotros.historia_p2">De como y donde lo haríamos, no sabíamos, solo sabíamos que Jesús, nos había dejado un gran ejemplo y un excelente modelo. Comenzamos con grupos pequeños, reuniéndonos en casas, cafés, parques y etc.</p>
+                    <p data-i18n="nosotros.historia_p3">Y fue así como, un 16 de abril del 2023, dimos inicio a lo que Dios nos encomendó hacer. Cada día el Señor iba añadiendo a los que formarían parte de esta gran familia.</p>
+                    <p data-i18n="nosotros.historia_p4">Hoy, damos gracias a nuestro amado Señor y Salvador Jesucristo, por seguir abriéndonos puertas en diversos lugares, donde seguimos cumpliendo su Gran Comisión.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pastors-section container">
+        <div class="pastors-grid">
+            <div class="pastor-img-col">
+                <img src="../img/nuestro-pastores.jpg" alt="Pastores Félix y Estefanía" data-editable-img="pastores_main">
+            </div>
+            <div class="pastor-text-col">
+                <h2 data-i18n="nosotros.pastores_titulo">Nuestros Pastores:</h2>
+                <div class="pastor-names">
+                    <p data-i18n="nosotros.pastores_nombres"><strong>Félix Ronceros</strong>, nacional de Perú y <strong>Estefanía Ganán</strong>, nacional de Ecuador.</p>
+                    <p style="margin-top:6px;"><span data-i18n="nosotros.pastores_llamado">Quienes en obediencia a su llamado al ministerio, ambos dijeron ...</span> <em style="color:#B45309; font-weight:700;" data-i18n="nosotros.pastores_cita">¡Heme aquí, envíame a mí! ... (Isaías 6:8)</em></p>
+                </div>
+                <div class="pastor-bio">
+                    <p data-i18n="nosotros.pastores_bio">Honramos su labor misionera, por los 5 continentes, capacitando líderes y pastores, levantando y enviando nuevos obreros transculturales, juntamente desarrollan su labor de plantación de iglesias, enviadoras y receptoras de misioneros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gray-banner">
+        <p data-i18n="nosotros.banner">...seguimos avanzando en América y el Mundo...</p>
+    </div>
+
+    <section class="branches-section container">
+        <h2 class="branches-title" data-i18n="nosotros.iglesias_titulo">Iglesias - Send Me</h2>
+        
+        <div class="branches-grid">
+            <div class="branch-card">
+                <img src="../img/bandera-liberia.jpg" class="flag-img" alt="Bandera Liberia">
+                <div class="branch-photo">
+                    <img src="../img/liberia.jpg" alt="Iglesia Liberia">
+                    <span class="branch-label" data-i18n="nosotros.iglesia_liberia">Monrovia-Liberia</span>
+                </div>
+            </div>
+
+            <div class="branch-card">
+                <img src="../img/bandera-cuba.jpg" class="flag-img" alt="Bandera Cuba">
+                <div class="branch-photo">
+                    <img src="../img/cuba.jpg" alt="Iglesia Cuba">
+                    <span class="branch-label" data-i18n="nosotros.iglesia_cuba">Pinar del Río-Cuba</span>
+                </div>
+            </div>
+
+            <div class="branch-card">
+                <img src="../img/bandera-leona.jpg" class="flag-img" alt="Bandera Sierra Leona">
+                <div class="branch-photo">
+                    <img src="../img/sierra-leon.jpg" alt="Iglesia Sierra Leona">
+                    <span class="branch-label" data-i18n="nosotros.iglesia_leona">Freetown-Sierra Leona</span>
+                </div>
+            </div>
+
+            <div class="branch-card">
+                <img src="../img/bandera-liberia.jpg" class="flag-img" alt="Bandera Liberia">
+                <div class="branch-photo">
+                    <img src="../img/ganta.jpeg" alt="Iglesia Ganta Liberia">
+                    <span class="branch-label" data-i18n="nosotros.ganta">Ganta Liberia</span>
+                </div>
+            </div>
+
+            <div class="branch-card">
+                <img src="../img/bandera-de-costa-de-marfil.jpg" class="flag-img" alt="Bandera Costa de Marfil">
+                <div class="branch-photo">
+                    <img src="../img/costa_de_marfil.jpeg" alt="Iglesia Costa de Marfil">
+                    <span class="branch-label" data-i18n="nosotros.costa_de_marfil">Costa de Marfil</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="overlay"></div>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <h3 data-i18n="footer.titulo">Organización Misionera Internacional</h3>
+            <img src="../img/logo.png" alt="Logo Mundo" class="footer-logo">
+            
+            <p data-i18n="footer.siguenos">Síganos a través de nuestras redes sociales:</p>
+            <div class="social-icons">
+                <a href="https://www.tiktok.com/@iglesiasendme" target="_blank" rel="noopener noreferrer" class="icon tiktok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank" rel="noopener noreferrer" class="icon facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@iglesiasendme" target="_blank" rel="noopener noreferrer" class="icon youtube"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/51961349393" target="_blank" rel="noopener noreferrer" class="icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/felixestefaniaronceros/" target="_blank" rel="noopener noreferrer" class="icon instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-bottom-copy">
+                © Organización Misionera Internacional “SEND ME – PERÚ”
+            </div>
+        </div>
+    </footer>
+    
+    <a href="#" class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="../js/scripts.js"></script>
+    <script src="../js/traducciones.js"></script>
+    <script src="../js/cms-demo.js"></script>
+</body>
+</html>

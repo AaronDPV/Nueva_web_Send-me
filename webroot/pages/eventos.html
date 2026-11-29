@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos | Send Me – Perú</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="shortcut icon" href="../../logo.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="../../index.html#muro-inicio">
+                    <img src="../img/logo.png" alt="Logo Send Me" class="logo-img">
+                    <div class="logo-brand-text">
+                        <span class="logo-brand-title">SEND ME – PERÚ</span>
+                        <span class="logo-brand-sub">Org. Misionera Internacional</span>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
+
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a class="nav-menu-a" href="../../index.html#muro-inicio" data-i18n="nav.inicio">-Inicio-</a>
+                    </li>
+                    <li><a class="nav-menu-a" href="nosotros.html" data-i18n="nav.nosotros">-Nuestra Iglesia-</a></li>
+                    <li><a class="nav-menu-a" href="campos_accion.html" data-i18n="nav.campos">-Campos de Acción-</a>
+                    </li>
+                    <li><a class="nav-menu-a active" href="eventos.html" data-i18n="nav.eventos">-Eventos-</a></li>
+                    <li id="darContainer">
+                        <a class="nav-menu-a" href="dar.html" data-i18n="nav.dar">-Como apoyarnos-</a>
+                        <div id="darMenu" class="dar-dropdown-custom">
+                            <a href="dar.html" data-i18n="nav.financiamiento">Financieramente</a>
+                            <a href="donar_objetos.html" data-i18n="nav.materialismo">Materialmente</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="lang-dropdown-container">
+                <button class="lang-globe-btn" id="langToggle" aria-label="Cambiar idioma">
+                    <i class="fas fa-globe"></i>
+                </button>
+                <div class="lang-dropdown-menu" id="langMenu">
+                    <button onclick="cambiarIdioma('es')" class="lang-option active">Español</button>
+                    <button onclick="cambiarIdioma('en')" class="lang-option">English</button>
+                    <button onclick="cambiarIdioma('fr')" class="lang-option">Français</button>
+                    <button onclick="cambiarIdioma('pt')" class="lang-option">Português</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-title-bar">
+        <div class="container">
+            <h1 data-i18n="eventos.titulo_pagina">Eventos</h1>
+        </div>
+    </div>
+
+    <!-- AGENDA DINÁMICA Y PRÓXIMAS TRANSMISIONES (ADMINISTRABLE EN VIVO) -->
+    <section class="container" style="padding:48px 22px 10px;">
+        <div
+            style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; margin-bottom:24px;">
+            <div>
+                <span class="section-eyebrow">Programación Ministerial</span>
+                <h2 style="font-size:1.85rem;">Próximos Eventos y Transmisiones</h2>
+            </div>
+            <button type="button" class="btn-gold admin-only-btn" onclick="openEventModal()">
+                <i class="fas fa-calendar-plus"></i> Programar Evento / Transmisión
+            </button>
+        </div>
+        <div class="vmp-cards-grid" id="dynamicAgendaContainer">
+            <!-- Renderizado dinámicamente desde localStorage -->
+        </div>
+    </section>
+
+    <!-- GALERÍA DE EVENTOS MINISTERIALES -->
+    <section class="events-section container">
+        <div style="text-align:center; margin-bottom:36px;">
+            <span class="section-eyebrow">Memoria Misionera</span>
+            <h2 style="font-size:2rem;">Galería de Eventos Internacionales</h2>
+        </div>
+
+        <div class="events-grid">
+            <div class="event-card">
+                <h3 data-i18n="eventos.viajes">Viajes Misioneros</h3>
+                <div class="img-wrap" onclick="openModal('modal-viajes')">
+                    <img src="../img/viajes.jpg" alt="Viajes Misioneros" data-editable-img="eventos_viajes">
+                    <div class="img-overlay"><span>Ver Galería</span></div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <h3 data-i18n="eventos.congresos">Congresos Misioneros</h3>
+                <div class="img-wrap" onclick="openModal('modal-congresos')">
+                    <img src="../img/congresos.jpg" alt="Congresos Misioneros" data-editable-img="eventos_congresos">
+                    <div class="img-overlay"><span>Ver Galería</span></div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <h3 data-i18n="eventos.culto">Culto Misionero Unido</h3>
+                <div class="img-wrap" onclick="openModal('modal-culto')">
+                    <img src="../img/culto.jpg" alt="Culto Misionero Unido" data-editable-img="eventos_culto">
+                    <div class="img-overlay"><span>Ver Galería</span></div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <h3 data-i18n="eventos.conferencias">Conferencias</h3>
+                <div class="img-wrap" onclick="openModal('modal-conferencias')">
+                    <img src="../img/capacitando iglesias 1.png" alt="Conferencias"
+                        data-editable-img="eventos_conferencias">
+                    <div class="img-overlay"><span>Ver Galería</span></div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <h3 data-i18n="eventos.graduacion">Graduación Escuela de Misiones</h3>
+                <div class="img-wrap" onclick="openModal('modal-graduacion')">
+                    <img src="../img/graduacion.jpg" alt="Graduación Escuela" data-editable-img="eventos_graduacion">
+                    <div class="img-overlay"><span>Ver Galería</span></div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <h3 data-i18n="eventos.capacitacion">Capacitación de Iglesias</h3>
+                <div class="img-wrap" onclick="openModal('modal-capacitacion')">
+                    <img src="../img/capacitacion.jpg" alt="Capacitación de Iglesias"
+                        data-editable-img="eventos_capacitacion">
+                    <div class="img-overlay"><span>Ver Galería</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal modal-index" id="modal-viajes">
+        <button class="close-btn-floating" onclick="closeModal('modal-viajes')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="eventos.viajes">Viajes Misioneros</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-gallery-grid">
+                <div class="gallery-card">
+                    <img src="../img/viaje-misionero-brasil.jpeg" alt="Brasil">
+                    <p class="img-caption">Viaje Misionero a Brasil</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/viajes2.jpeg" alt="Bolivia">
+                    <p class="img-caption">Viaje Misionero a Bolivia</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/viajes3.jpeg" alt="Panamá">
+                    <p class="img-caption">Viaje Misionero a Panamá</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/viajes4.jpeg" alt="Colombia">
+                    <p class="img-caption">Viaje Misionero a Colombia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-congresos">
+        <button class="close-btn-floating" onclick="closeModal('modal-congresos')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="eventos.congresos">Congresos Misioneros</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-gallery-grid">
+                <img src="../img/congreso2.jpeg" alt="Congreso 1">
+                <img src="../img/congreso-misionero.jpeg" alt="Congreso 2">
+                <img src="../img/congreso-misionero2.jpeg" alt="Congreso 3">
+                <img src="../img/congresos.jpg" alt="Congreso 4">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-culto">
+        <button class="close-btn-floating" onclick="closeModal('modal-culto')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="eventos.culto">Culto Misionero Unido</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-gallery-grid">
+                <img src="../img/unidos2.jpeg" alt="Unidos 1">
+                <img src="../img/unidos3.jpeg" alt="Unidos 2">
+                <img src="../img/unidos4.jpeg" alt="Unidos 3">
+                <img src="../img/culto.jpg" alt="Unidos 4">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-conferencias">
+        <button class="close-btn-floating" onclick="closeModal('modal-conferencias')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="eventos.conferencias">Conferencias</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-gallery-grid">
+                <div class="gallery-card">
+                    <img src="../img/buenos_aires.jpeg" alt="Buenos Aires">
+                    <p class="img-caption">BUENOS AIRES - 2019</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/santiago_chile.jpeg" alt="Santiago de Chile">
+                    <p class="img-caption">SANTIAGO DE CHILE - 2019</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/conferencia-ecuador.jpeg" alt="Ecuador">
+                    <p class="img-caption">SAN JOSÉ DE PALORA - ECUADOR, 2021</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/conferencia-matrimonio.jpeg" alt="SJL">
+                    <p class="img-caption">Conferencia de matrimonios - SJL 2018</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-graduacion">
+        <button class="close-btn-floating" onclick="closeModal('modal-graduacion')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="eventos.graduacion">Graduación Escuela de Misiones</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-gallery-grid">
+                <img src="../img/graduacion2.jpeg" alt="Graduación 1">
+                <div class="gallery-card">
+                    <img src="../img/graduacion3.jpeg" alt="Monrovia Liberia">
+                    <p class="img-caption">Felicitamos a la promoción 2025 de la Escuela de Misiones Monrovia-Liberia,
+                        África</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/graduacion4.jpeg" alt="Cauca Colombia">
+                    <p class="img-caption">PROMOCIÓN EN EL CAUCA-COLOMBIA, 2023</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/graduacion5.jpeg" alt="Kichwa Ecuador">
+                    <p class="img-caption">Promoción Comunidad Indígena Kichwa-Ecuador 2020</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/Promo-2019-I.jpeg" alt="Shipibos Perú">
+                    <p class="img-caption">Promo 2019-I Shipibos-Perú</p>
+                </div>
+                <div class="gallery-card">
+                    <img src="../img/Promo-2019-II.jpeg" alt="Cuchaentza Ecuador">
+                    <p class="img-caption">Promo 2019-II Cuchaentza-Ecuador</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-capacitacion">
+        <button class="close-btn-floating" onclick="closeModal('modal-capacitacion')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="eventos.capacitacion">Capacitación de Iglesias</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-gallery-grid">
+                <img src="../img/capacitando2.jpeg" alt="Capacitando 1">
+                <img src="../img/capacitando3.jpeg" alt="Capacitando 2">
+                <img src="../img/capacitando4.jpeg" alt="Capacitando 3">
+                <img src="../img/capacitando5.jpeg" alt="Capacitando 4">
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <h3 data-i18n="footer.titulo">Organización Misionera Internacional</h3>
+            <img src="../img/logo.png" alt="Logo Mundo" class="footer-logo">
+
+            <p data-i18n="footer.siguenos">Síganos a través de nuestras redes sociales:</p>
+            <div class="social-icons">
+                <a href="https://www.tiktok.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon tiktok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank"
+                    rel="noopener noreferrer" class="icon facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon youtube"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/51961349393" target="_blank" rel="noopener noreferrer" class="icon whatsapp"><i
+                        class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/iglesiasendme/" target="_blank" rel="noopener noreferrer"
+                    class="icon instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-bottom-copy">
+                © Organización Misionera Internacional “SEND ME – PERÚ”
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="../js/scripts.js"></script>
+    <script src="../js/traducciones.js"></script>
+    <script src="../js/cms-demo.js"></script>
+</body>
+
+</html>

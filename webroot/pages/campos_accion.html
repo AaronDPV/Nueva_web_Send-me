@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campos de Acción | Send Me – Perú</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="shortcut icon" href="../../logo.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="../../index.html#muro-inicio">
+                    <img src="../img/logo.png" alt="Logo Send Me" class="logo-img">
+                    <div class="logo-brand-text">
+                        <span class="logo-brand-title">SEND ME – PERÚ</span>
+                        <span class="logo-brand-sub">Org. Misionera Internacional</span>
+                    </div>
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Abrir menú"><i class="fas fa-bars"></i></button>
+
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a class="nav-menu-a" href="../../index.html#muro-inicio" data-i18n="nav.inicio">-Inicio-</a>
+                    </li>
+                    <li><a class="nav-menu-a" href="nosotros.html" data-i18n="nav.nosotros">-Nuestra Iglesia-</a></li>
+                    <li><a class="nav-menu-a active" href="campos_accion.html" data-i18n="nav.campos">-Campos de
+                            Acción-</a></li>
+                    <li><a class="nav-menu-a" href="eventos.html" data-i18n="nav.eventos">-Eventos-</a></li>
+                    <li id="darContainer">
+                        <a class="nav-menu-a" href="dar.html" data-i18n="nav.dar">-Como apoyarnos-</a>
+                        <div id="darMenu" class="dar-dropdown-custom">
+                            <a href="dar.html" data-i18n="nav.financiamiento">Financieramente</a>
+                            <a href="donar_objetos.html" data-i18n="nav.materialismo">Materialmente</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="lang-dropdown-container">
+                <button class="lang-globe-btn" id="langToggle" aria-label="Cambiar idioma">
+                    <i class="fas fa-globe"></i>
+                </button>
+                <div class="lang-dropdown-menu" id="langMenu">
+                    <button onclick="cambiarIdioma('es')" class="lang-option active">Español</button>
+                    <button onclick="cambiarIdioma('en')" class="lang-option">English</button>
+                    <button onclick="cambiarIdioma('fr')" class="lang-option">Français</button>
+                    <button onclick="cambiarIdioma('pt')" class="lang-option">Português</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-title-bar">
+        <div class="container">
+            <h1 data-i18n="servicios.titulo_pagina">Campos de Acción</h1>
+        </div>
+    </div>
+
+    <section class="services-section container">
+
+        <div class="service-card main-card">
+            <div class="card-image">
+                <img src="../img/culto-semanal.png" alt="Cultos Semanales" data-editable-img="servicios_cultos">
+            </div>
+            <div class="card-content">
+                <h2 data-i18n="servicios.cultos_titulo">Cultos Semanales</h2>
+                <p data-i18n="servicios.cultos_p1">Cada semana, la Iglesia como cuerpo de Cristo, se reúne para adorar a
+                    Dios, en comunidad, a través de, oraciones, alabanzas, lectura bíblica y la palabra (predicación).
+                </p>
+                <p data-i18n="servicios.cultos_p2">Durante el culto, la congregación participa en unidad, lo que
+                    fortalece nuestra fe, y fomenta la solidaridad y la hermandad como Cristo nos enseñó.</p>
+                <button class="btn-ver-mas" onclick="openModal('modal-cultos')" data-i18n="servicios.btn_ver_mas">Ver
+                    más</button>
+            </div>
+        </div>
+
+        <div class="secondary-services-grid">
+
+            <div class="service-card secondary-card">
+                <h2 data-i18n="servicios.rj_titulo">Red de Joshua (RJ)</h2>
+                <div class="card-image">
+                    <img src="../img/rj.jpg" alt="Red de Joshua" data-editable-img="campo_rj">
+                </div>
+                <button class="btn-ver-mas" onclick="openModal('modal-rj')" data-i18n="servicios.btn_ver_mas">Ver
+                    más</button>
+            </div>
+
+            <div class="service-card secondary-card">
+                <h2 data-i18n="servicios.rd_titulo">Red de Discípulos (RD)</h2>
+                <div class="card-image">
+                    <img src="../img/rd.jpg" alt="Red de Discípulos" data-editable-img="campo_rd">
+                </div>
+                <button class="btn-ver-mas" onclick="openModal('modal-rd')" data-i18n="servicios.btn_ver_mas">Ver
+                    más</button>
+            </div>
+
+            <div class="service-card secondary-card">
+                <h2 data-i18n="servicios.escuela_misiones_titulo">Escuela de Misiones</h2>
+                <div class="card-image">
+                    <img src="../img/escuela-misiones.png" alt="Escuela de Misiones" data-editable-img="campo_escuela">
+                </div>
+                <button class="btn-ver-mas" onclick="openModal('modal-escuela')" data-i18n="servicios.btn_ver_mas">Ver
+                    más</button>
+            </div>
+
+            <div class="service-card secondary-card">
+                <h2 data-i18n="servicios.escuela_biblica_titulo">Escuela Bíblica</h2>
+                <div class="card-image">
+                    <img src="../img/escuela-biblica.png" alt="Escuela Bíblica" data-editable-img="campo_seminario">
+                </div>
+                <button class="btn-ver-mas" onclick="openModal('modal-seminario')" data-i18n="servicios.btn_ver_mas">Ver
+                    más</button>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal modal-wide" id="modal-cultos">
+        <button class="close-btn-floating" onclick="closeModal('modal-cultos')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="servicios.modal_cultos_header1">Iglesia Perú</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row" style="margin-bottom:28px;">
+                <div class="modal-img-container">
+                    <img src="../img/iglesia.jpg" alt="Iglesia Perú">
+                </div>
+                <div class="modal-text-content">
+                    <p data-i18n="servicios.modal_cultos_p1">La Organización Misionera Internacional <strong>“Send
+                            Me”</strong>, la cual su nombre significa <strong>“Envíame a Mí”</strong>, nombre el cual
+                        está basado en aquella respuesta dada al Señor, cuando preguntaba:</p>
+                    <p class="quote"><em data-i18n="servicios.modal_cultos_quote">“¿A quién enviaré o quien irá por
+                            nosotros?”</em></p>
+                    <p data-i18n="servicios.modal_cultos_p2">Y fue ahí en el libro de Isaías capítulo 6, versículo 8,
+                        cuando se oye aquella respuesta: <strong>“¡Heme aquí, ENVÍAME A MÍ!”</strong></p>
+                </div>
+            </div>
+
+            <div class="modal-section-header" style="border-radius:10px; margin-bottom:20px;">
+                <h3 data-i18n="servicios.modal_cultos_header2">Iglesias - Anexos</h3>
+            </div>
+            <div class="modal-split-row">
+                <div class="modal-img-figure">
+                    <img src="../img/paraiso.png" alt="Iglesia Anexo">
+                    <span class="caption-italic" style="display:block; margin-top:8px; font-style:italic;"
+                        data-i18n="servicios.modal_cultos_caption">Iglesia - Anexo “Paraíso del Valle”</span>
+                </div>
+                <div class="modal-text-content">
+                    <p data-i18n="servicios.modal_cultos_p3">En nuestro segundo año de labor ministerial, un <strong>05
+                            de abril de 2025</strong>, dimos por inaugurado, nuestra primera iglesia hija.</p>
+                    <p data-i18n="servicios.modal_cultos_p4">Una extensión de la iglesia central, con el objetivo de
+                        alcanzar a nuevas vidas, donde no hay acceso de poder tener una iglesia local.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-wide" id="modal-rj">
+        <button class="close-btn-floating" onclick="closeModal('modal-rj')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="servicios.modal_rj_header">Red de Joshua - RJ</h3>
+        </div>
+        <div class="modal-content-body">
+            <p class="intro-text" data-i18n="servicios.modal_rj_intro" style="margin-bottom:12px;">
+                La Red de Joshua, es un programa dirigido a <strong>“Los Niños”</strong>, quienes representan la Nueva
+                Generación de nuestra nación, con el objetivo de brindar enseñanzas basadas en principios de moral y
+                conducta y sobre todo valores que fortalezcan su hogar y su comunidad.
+            </p>
+            <p class="location-text" data-i18n="servicios.modal_rj_location" style="color:var(--text-muted);">
+                Actualmente estamos trabajando en diferentes lugares, del distrito de San Juan de Lurigancho y de la
+                provincia de Huarochirí, todo ello ubicado en Lima - Perú.
+            </p>
+
+            <div class="gallery-grid gallery-rj">
+                <div class="gallery-item">
+                    <div class="rj-slider">
+                        <img src="../img/rj-pedregal.png" alt="RJ Pedregal 1">
+                        <img src="../img/rj-pedregal2.png.jpeg" alt="RJ Pedregal 2">
+                        <img src="../img/rj-pedregal3.png.jpeg" alt="RJ Pedregal 3">
+                        <img src="../img/rj-pedregal4.png.jpeg" alt="RJ Pedregal 4">
+                        <img src="../img/rj-pedregal5.png.jpeg" alt="RJ Pedregal 5">
+                    </div>
+                    <span data-i18n="servicios.rj_pedregal">RJ - Pedregal</span>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="rj-slider">
+                        <img src="../img/rj-paraiso.png" alt="RJ Paraíso 1">
+                        <img src="../img/rj-valle2.jpeg" alt="RJ Paraíso 2">
+                        <img src="../img/rj-valle3.jpeg" alt="RJ Paraíso 3">
+                        <img src="../img/rj-valle4.jpeg" alt="RJ Paraíso 4">
+                        <img src="../img/rj-valle5.jpeg" alt="RJ Paraíso 5">
+                    </div>
+                    <span data-i18n="servicios.rj_paraiso">RJ - Paraíso del Valle</span>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="rj-slider">
+                        <img src="../img/rj-mariategui.png" alt="RJ Mariátegui 1">
+                        <img src="../img/rj-mariategui2.jpeg" alt="RJ Mariátegui 2">
+                        <img src="../img/rj-mariategui3.jpeg" alt="RJ Mariátegui 3">
+                        <img src="../img/rj-mariategui4.jpeg" alt="RJ Mariátegui 4">
+                        <img src="../img/rj-mariategui5.jpeg" alt="RJ Mariátegui 5">
+                    </div>
+                    <span data-i18n="servicios.rj_mariategui">RJ - Mariátegui</span>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="rj-slider">
+                        <img src="../img/rj-palomar.png" alt="RJ Palomar 1">
+                        <img src="../img/rj-palomar2.jpeg" alt="RJ Palomar 2">
+                        <img src="../img/rj-palomar3.jpeg" alt="RJ Palomar 3">
+                        <img src="../img/rj-palomar4.jpeg" alt="RJ Palomar 4">
+                        <img src="../img/rj-palomar5.jpeg" alt="RJ Palomar 5">
+                    </div>
+                    <span data-i18n="servicios.rj_palomar">RJ - Palomar</span>
+                </div>
+
+                <div class="gallery-item last-centered">
+                    <div class="rj-slider">
+                        <img src="../img/rj-montenegro.png" alt="RJ Montenegro 1">
+                        <img src="../img/rj-montenegro2.jpeg" alt="RJ Montenegro 2">
+                        <img src="../img/rj-montenegro3.jpeg" alt="RJ Montenegro 3">
+                        <img src="../img/rj-montenegro4.jpeg" alt="RJ Montenegro 4">
+                        <img src="../img/rj-montenegro5.jpeg" alt="RJ Montenegro 5">
+                    </div>
+                    <span data-i18n="servicios.rj_montenegro">RJ - Montenegro</span>
+                </div>
+
+                <div class="gallery-item last-centered">
+                    <div class="rj-slider">
+                        <img src="../img/santa-maria-rj.jpeg" alt="RJ Santa María 1">
+                        <img src="../img/santa-maria-rj.jpeg" alt="RJ Santa María 2">
+                        <img src="../img/santa-maria-rj.jpeg" alt="RJ Santa María 3">
+                        <img src="../img/santa-maria-rj.jpeg" alt="RJ Santa María 4">
+                        <img src="../img/santa-maria-rj.jpeg" alt="RJ Santa María 5">
+                    </div>
+                    <span data-i18n="servicios.rj_santa-maria">RJ - Santa María</span>
+                </div>
+
+                <div class="gallery-item last-centered">
+                    <div class="rj-slider">
+                        <img src="../img/san-hilarion-rj.jpeg" alt="RJ San Hilarión 1">
+                        <img src="../img/san-hilarion-rj.jpeg" alt="RJ San Hilarión 2">
+                        <img src="../img/san-hilarion-rj.jpeg" alt="RJ San Hilarión 3">
+                        <img src="../img/san-hilarion-rj.jpeg" alt="RJ San Hilarión 4">
+                        <img src="../img/san-hilarion-rj.jpeg" alt="RJ San Hilarión 5">
+                    </div>
+                    <span data-i18n="servicios.rj_san-hilarion">RJ - San Hilarión</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-wide" id="modal-rd">
+        <button class="close-btn-floating" onclick="closeModal('modal-rd')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="servicios.modal_rd_header">Red de Discípulos - RD</h3>
+        </div>
+        <div class="modal-content-body">
+            <p class="intro-text" data-i18n="servicios.modal_rd_intro" style="margin-bottom:12px;">
+                La Red de Discípulos, es un extensión de la iglesia "SEND ME", de realizar reuniones de estudio en los
+                hogares, con el fin de alcanzar a nuevos creyentes y de concientizarlos con principios de moral y
+                conducta a través de enseñanzas bíblicas, que fortalezcan al hogar y a la comunidad.
+            </p>
+            <p class="location-text" data-i18n="servicios.modal_rd_location" style="color:var(--text-muted);">
+                Actualmente estamos trabajando en diferentes lugares del distrito de San Juan de Lurigancho, en Lima -
+                Perú.
+            </p>
+
+            <div class="gallery-grid gallery-rd">
+                <div class="gallery-item">
+                    <img src="../img/rd-palomar.png" alt="RD Palomar">
+                    <span data-i18n="servicios.rd_palomar">RD - Palomar</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="../img/rd-monte-negro.png" alt="RD Montenegro">
+                    <span data-i18n="servicios.rd_montenegro">RD - Montenegro</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="../img/rd-huascar.png" alt="RD Huáscar">
+                    <span data-i18n="servicios.rd_huascar">RD - Huáscar</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="../img/rd-hilarion.png" alt="RD San Hilarión">
+                    <span data-i18n="servicios.rd_hilarion">RD - San Hilarión</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-escuela">
+        <button class="close-btn-floating" onclick="closeModal('modal-escuela')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.escuela_title">Escuela de Misiones</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="../img/missions-school.jpg" alt="Escuela de Misiones"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.escuela_sub">La Escuela Internacional de Misiones Transculturales “SEND ME
+                        MISSIONS SCHOOL - S.M.S”</h4>
+                    <p data-i18n="modal.escuela_text">Es parte del área formativa de la organización, con el fin de
+                        capacitar en el ámbito cognitivo y actitudinal de los nuevos obreros al campo (misioneros).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal modal-index" id="modal-seminario">
+        <button class="close-btn-floating" onclick="closeModal('modal-seminario')">&times;</button>
+        <div class="modal-section-header">
+            <h3 data-i18n="modal.seminario_title">Seminario Bíblico</h3>
+        </div>
+        <div class="modal-content-body">
+            <div class="modal-split-row">
+                <div class="modal-img-container"><img src="../img/bible-school.jpg" alt="Seminario Bíblico"></div>
+                <div class="modal-text-content">
+                    <h4 data-i18n="modal.seminario_sub">El Seminario Bíblico “SEND ME BIBLE SCHOOL - S.B.S”</h4>
+                    <p data-i18n="modal.seminario_text">Es parte del área formativa de la organización, con el fin de
+                        capacitar de manera más profunda a la iglesia en general (a través de diversos cursos). A la vez
+                        está dirigido a los líderes, obreros y pastores que anhelan una formación teológica de nivel
+                        superior.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="overlay"></div>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <h3 data-i18n="footer.titulo">Organización Misionera Internacional</h3>
+            <img src="../img/logo.png" alt="Logo Mundo" class="footer-logo">
+
+            <p data-i18n="footer.siguenos">Síganos a través de nuestras redes sociales:</p>
+            <div class="social-icons">
+                <a href="https://www.tiktok.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon tiktok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100066844622608" target="_blank"
+                    rel="noopener noreferrer" class="icon facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.youtube.com/@iglesiasendme" target="_blank" rel="noopener noreferrer"
+                    class="icon youtube"><i class="fab fa-youtube"></i></a>
+                <a href="https://wa.me/51961349393" target="_blank" rel="noopener noreferrer" class="icon whatsapp"><i
+                        class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/felixestefaniaronceros/" target="_blank" rel="noopener noreferrer"
+                    class="icon instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-bottom-copy">
+                © Organización Misionera Internacional “SEND ME – PERÚ”
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="../js/scripts.js"></script>
+    <script src="../js/traducciones.js"></script>
+    <script src="../js/cms-demo.js"></script>
+</body>
+
+</html>

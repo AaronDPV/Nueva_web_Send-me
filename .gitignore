@@ -1,0 +1,13 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Entornos y plataformas
+.vercel/
+node_modules/
+.env
+.env.*
+*.log
