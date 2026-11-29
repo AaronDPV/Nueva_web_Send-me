@@ -3371,7 +3371,11 @@ body.pastor-edit-mode .event-item-admin {
 @media (max-width: 980px) {
     body {
         padding-top: var(--body-top-offset, 58px);
-        padding-bottom: 76px;
+        padding-bottom: 0;
+    }
+
+    .main-footer {
+        padding-bottom: calc(62px + 32px + env(safe-area-inset-bottom, 0px));
     }
 
     body.pastor-edit-mode {
